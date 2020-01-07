@@ -10,5 +10,19 @@ Actuators are things that the robot uses to change the environment or itself.
 
 ### Position sensors (IMU, gyroscope, compass, accelerometer)
 
-### Optical sensors
+### Optical sensors (cameras, color sensors)
+
+### Distance sensors
+
+## Types of Actuators
+
+### Motors and Motor Controllers
+
+### Solenoids
+
+### LEDs and lights
+
+### Servos
+
+### Electromagnets
 
