@@ -1,0 +1,14 @@
+# Sensors and Actuators
+
+Sensors are things that bring information about the surroundings into the robot.
+
+Actuators are things that the robot uses to change the environment or itself.
+
+## Types of Sensors
+
+### Encoders
+
+### Position sensors (IMU, gyroscope, compass, accelerometer)
+
+### Optical sensors
+
