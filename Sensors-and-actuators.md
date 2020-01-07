@@ -36,3 +36,5 @@ REV Robotics: http://www.revrobotics.com/frc/
 CTR Electronics: www.ctr-electronics.com/products
 
 AndyMark: https://www.andymark.com/pages/electrical
+
+Adafruit sensors: https://www.adafruit.com/category/35
