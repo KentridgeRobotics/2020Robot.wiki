@@ -5,6 +5,9 @@ Sensors are things that bring information about the surroundings into the robot.
 Actuators are things that the robot uses to change the environment or itself.
 
 ## Types of Sensors
+http://www.revrobotics.com/rev-31-1557/
+it tells the collors of the sensor then sends what it is which would then show what color it is
+
 
 ### Encoders
 Used to measure things like motion. Creates signals that can be "decoded" from the Encoder class.
