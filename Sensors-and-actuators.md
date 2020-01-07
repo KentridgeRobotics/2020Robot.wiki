@@ -16,6 +16,8 @@ https://www.andymark.com/categories/encoders (hardware)
 ### Optical sensors (cameras, color sensors)
 
 ### Distance sensors
+One type of distance sensor is the ultrasonic sensor. This sends an ultrasonic wave out to an object and it reflects the wave back to the sensor. The sensor can calculate the distance by using how long the wave took to return.
+One example:https://www.andymark.com/products/ultrasonic-proximity-sensor-ez0-mb1200-maxbotix?via=Z2lkOi8vYW5keW1hcmsvV29ya2FyZWE6Ok5hdmlnYXRpb246OlNlYXJjaFJlc3VsdHMvJTdCJTIyYnV0dG9uJTIyJTNBJTIyc2VhcmNoJTIyJTJDJTIycSUyMiUzQSUyMmRpc3RhbmNlK3NlbnNvciUyMiUyQyUyMnV0ZjglMjIlM0ElMjIlRTIlOUMlOTMlMjIlN0Q
 
 ## Types of Actuators
 
