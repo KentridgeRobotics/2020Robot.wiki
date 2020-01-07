@@ -24,6 +24,7 @@ https://www.andymark.com/categories/encoders (hardware)
 ### Solenoids
 Coils of wire that act as magnets and can move a piston when an electric current is run through them.
 Some uses of solenoids could be to start a car or ring a doorbell.
+One type of solenoid valve uses air to move an actuator on a robot.
 
 ### LEDs and lights
 
