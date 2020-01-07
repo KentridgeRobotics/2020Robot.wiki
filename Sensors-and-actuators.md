@@ -26,3 +26,11 @@ Actuators are things that the robot uses to change the environment or itself.
 
 ### Electromagnets
 
+
+# Helpful links
+
+REV Robotics: http://www.revrobotics.com/frc/
+
+CTR Electronics: www.ctr-electronics.com/products
+
+AndyMark: https://www.andymark.com/pages/electrical
