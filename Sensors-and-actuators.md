@@ -25,7 +25,7 @@ One example:https://www.andymark.com/products/ultrasonic-proximity-sensor-ez0-mb
 ## Types of Actuators
 
 ### Motors and Motor Controllers
-
+Motors are machines that convert electrical energy into mechanical energy. Motor controllers have manual or automatic ways to start and stop the motor. http://www.revrobotics.com/rev-11-2158/ (Motor controller with USB conectivity) 
 ### Solenoids
 Coils of wire that act as magnets and can move a piston when an electric current is run through them.
 Some uses of solenoids could be to start a car or ring a doorbell.
