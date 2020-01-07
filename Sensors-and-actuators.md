@@ -15,6 +15,7 @@ https://docs.wpilib.org/en/latest/docs/software/sensors/encoders-software.html (
 https://www.andymark.com/categories/encoders (hardware)
 
 ### Position sensors (IMU, gyroscope, compass, accelerometer)
+Records the velocity (gyroscope), acceleration (accelerometer), and direction (compass). can be used for calculating different things we need such based on different properties of robot motion {https://www.adafruit.com/category/521}
 
 ### Optical sensors (cameras, color sensors)
 
