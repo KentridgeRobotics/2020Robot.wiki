@@ -20,7 +20,7 @@ Actuators are things that the robot uses to change the environment or itself.
 
 ### Solenoids
 Coils of wire that act as magnets and can move a piston when an electric current is run through them.
-
+Some uses of solenoids could be to start a car or ring a doorbell.
 
 ### LEDs and lights
 
