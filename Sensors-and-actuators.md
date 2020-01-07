@@ -7,6 +7,9 @@ Actuators are things that the robot uses to change the environment or itself.
 ## Types of Sensors
 
 ### Encoders
+Used to measure things like motion. Creates signals that can be "decoded" from the Encoder class.
+https://docs.wpilib.org/en/latest/docs/software/sensors/encoders-software.html (software)
+https://www.andymark.com/categories/encoders (hardware)
 
 ### Position sensors (IMU, gyroscope, compass, accelerometer)
 
