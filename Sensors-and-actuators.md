@@ -36,6 +36,7 @@ https://www.andymark.com/products/ckd-single-solenoid-valve-2-position
 ### LEDs and lights
 
 ### Servos
+Simpler to work with than motors, but much slower. https://www.andymark.com/products/rev-smart-robot-servo
 
 ### Electromagnets
 
