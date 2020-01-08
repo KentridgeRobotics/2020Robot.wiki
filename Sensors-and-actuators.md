@@ -40,7 +40,7 @@ https://www.andymark.com/products/ckd-single-solenoid-valve-2-position
 Simpler to work with than motors, but much slower. https://www.andymark.com/products/rev-smart-robot-servo
 
 ### Electromagnets
-
+http://www.revrobotics.com/rev-31-1462/ a magnet that runs on electricity rather than a permanent magnet
 
 # Helpful links
 
