@@ -50,7 +50,7 @@ One type of solenoid valve uses air to move an actuator on a robot.
 https://www.andymark.com/products/ckd-single-solenoid-valve-2-position
 
 ### **LEDs and lights**
-
+LED stands for light-emitting diode. It's a light source that emits when a current flows through it. Modern LEDs are available across the visible, ultraviolet, and infrared wavelengths, with high light output. 
 ### **Servos**
 Simpler to work with than motors, but much slower. https://www.andymark.com/products/rev-smart-robot-servo
 
