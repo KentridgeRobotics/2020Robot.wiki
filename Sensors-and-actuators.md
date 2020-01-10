@@ -29,7 +29,8 @@ Hydraulic:
 A cylinder or motor filled with liquid in which it then can use the principle of hydraulics to facilitate mechanical movement. 
 
 Pneumatic: 
-In this kind of actuator, a vacuum or compressed air is used to create the energy needed to facilitate the large linear and rotation movement it is typically used for. It is quick to start up and stop.
+In this kind of actuator, a vacuum or compressed air is used to create the energy needed to facilitate the large linear and rotation movement it is typically used for. It is quick to start up and stop. 
+Ex: https://www.grainger.com/category/pneumatics/pneumatic-motors/air-motors
 
 Electrical:
 This is one of the more typically used actuators and runs on, as its name suggests, electricity. It uses the electricity to facilitate smooth movement and is used for its availability.
