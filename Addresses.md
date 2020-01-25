@@ -1,0 +1,1 @@
+sensors TCS34725:0x29
