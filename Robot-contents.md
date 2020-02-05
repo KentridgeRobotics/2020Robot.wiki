@@ -22,5 +22,6 @@ TalonSRX:to control speed on the chomper from going up and down
 
 ## Ball Feeder
 * Two proximity sensors (Adafruit VCNL4010; This has I2C)
+* Datasheet: https://cdn-shop.adafruit.com/product-files/466/vcnl4010.pdf
 
 ## Climber
