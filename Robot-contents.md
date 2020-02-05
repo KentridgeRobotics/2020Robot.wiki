@@ -18,6 +18,7 @@ What sensors and actuators and supporting electronics do we need to put on the r
 
 ## Ball intake
 * REV Robotics through bore encoder. Hall Effect sensor. (Research this) Possibly a limit switch as well.
+Virat
 
 ## Ball Feeder
 * Two proximity sensors (Adafruit VCNL4010; This has I2C)
