@@ -10,7 +10,7 @@ What sensors and actuators and supporting electronics do we need to put on the r
 * Ultrasonic range finders, multiple facing different directions
 ** Maybe 2 rangefinder modules, with 4 ultrasonic sensors on each
 * Vision camera (Limelight or Pixy camera) for targeting (Luke)
-* Gyro/IMU (Tony)
+* Gyro/IMU
 
 ## Drive
 
@@ -20,6 +20,6 @@ What sensors and actuators and supporting electronics do we need to put on the r
 * REV Robotics through bore encoder. Hall Effect sensor. (Research this) Possibly a limit switch as well.
 
 ## Ball Feeder
-* Two proximity sensors (Adafruit VCNL4010; This has I2C)
+* Two proximity sensors (Adafruit VCNL4010; This has I2C) (Tony)
 
 ## Climber
