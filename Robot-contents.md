@@ -17,6 +17,10 @@ What sensors and actuators and supporting electronics do we need to put on the r
 ## Shooter
 
 ## Ball intake
+* REV Robotics through bore encoder. Hall Effect sensor. (Research this) Possibly a limit switch as well.
+
+## Ball Feeder
+* Two proximity sensors (Adafruit VCNL4010; This has I2C)
 
 ## Climber
 
