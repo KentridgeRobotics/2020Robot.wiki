@@ -23,4 +23,4 @@ What sensors and actuators and supporting electronics do we need to put on the r
 * Two proximity sensors (Adafruit VCNL4010; This has I2C)
 
 ## Climber
-
+Tony
