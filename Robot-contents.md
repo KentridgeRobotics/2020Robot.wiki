@@ -9,7 +9,7 @@ What sensors and actuators and supporting electronics do we need to put on the r
 ** Maybe 
 * Ultrasonic range finders, multiple facing different directions
 ** Maybe 2 rangefinder modules, with 4 ultrasonic sensors on each
-* Vision camera (Limelight or Pixy camera) for targeting
+* Vision camera (Limelight or Pixy camera) for targeting (Luke)
 * Gyro/IMU
 
 ## Drive
